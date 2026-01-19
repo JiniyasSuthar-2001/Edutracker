@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+djangorestframework-simplejwt
+python-dotenv
+django-cors-headers
+gunicorn
+whitenoise
+psycopg2-binary     # Only if using PostgreSQL on deployment
+Pillow              # For image handling, if needed
